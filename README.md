@@ -523,6 +523,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 ### Sprites ###
 
 * [LPC Spritesheet Character Generator][395] - A pixel-art RPG-style character spritesheet generator. Arts are dual licensed : [GNU GPLv3][23] and [CC-BY-SA3][127].
+* [PixelFx Studio][459] - 244 animated pixel art VFX sprite sheets with live browser palette and timing customization, built on Patch's open-source pixelfx. [Expat][11].
 * [SpriteLib][8] - A big collection of sprites. Available in PNG. [CPL 1.0][9].
 
 ## Graphics Tools ##
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://pixelfx.io/
