@@ -68,6 +68,8 @@ us today!
 
 This contains collections of miscellaneous assets of different kinds.
 
+* [Linguabase][459] - English word data for word games (clues, categories,
+  antonyms, associations), with demos built from it. [CC0][289].
 * [Openclipart][288] - A giant collection of clip art. [CC0][289].
 * [OpenGameArt.org][7] - A large collection of art intended for game
   development. Various licenses, including free ones.
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://www.linguabase.org/demos.html
