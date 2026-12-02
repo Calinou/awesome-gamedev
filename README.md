@@ -578,6 +578,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 ### Spritesheet Tools ###
 
+* [MyOnlineImages Pixel & Sprite Hub][459] - Browser-local open-source pixel art, sprite sheet, and tileset extruder workbench with zero uploads. [Expat][11].
 * [Piskel][15] - Online pixel art and animated sprite creator. [GNU AGPLv3][27]
   or later.
 
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://myonlineimages.top/category/pixel/
