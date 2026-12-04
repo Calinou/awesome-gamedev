@@ -134,6 +134,9 @@ This contains collections of miscellaneous assets of different kinds.
 * [jsfxr][290] - A tool like sfxr-sdl but in ECMAScript. [Unlicense][305].
 * [Opsound][70] - A collection of assorted sounds. [CC-BY-SA-3.0][127].
 * [sfxr-sdl][321] - A tool to generate sounds. [Expat][11].
+* [Slap Alert Free Sounds][459] - A collection of 64 sound effects (notification
+  chimes, alarms, UI clicks, retro game and cartoon sounds) in MP3, WAV, OGG
+  and more. [CC0][289].
 * [SoundBible's Royalty-free section][32] - A collection of CC or
   public-domain-licensed sounds. Various licenses, all CC or public domain.
 
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://slapalert.com/sounds
