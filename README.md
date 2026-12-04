@@ -495,6 +495,8 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 * [Free stuff by 7Soul1][3] - A collection of various game-related
   assets. Available in PNG. Public domain.
+* [Mint Free 3D Models][459] - A collection of about 3,900 3D models in 38
+  categories. Available in GLB. [CC0][289].
 * [openclipart][6] - A collection of various clip art. Available in PNG. Public domain.
 * [Remastered Tyrian graphics][331] - A collection of pixel spreadsheets for a
   top-down shooter. [CC0][289].
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://mint.gg/free-3d-models
