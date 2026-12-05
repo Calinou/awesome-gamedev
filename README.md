@@ -271,6 +271,7 @@ Unless stated otherwise, these engines are implemented in ECMAScript.
 * [PuzzleScript][362] - [Expat][11].
 * [Sprig][431] - [MIT][403].
 * [Superpowers][357] - [ISC][358].
+* [ThreeNative][459] - Three.js and TypeScript game framework built for AI coding agents. Also runs in a native C++ host. [MIT][403].
 
 ### Physics ###
 
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/ThreeNativeHQ/threenative-engine
