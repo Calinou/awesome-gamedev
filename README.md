@@ -824,6 +824,8 @@ This is a catch-all category for things that don't fit anywhere else.
   Canvas API easier. Implemented in ECMAScript. [Expat][11].
 * [EnginesDatabase.com][435] - A crowd-sourced database website of Game
   Engines and free (as in freedom) games for each engine.
+* [GameCraft Studio][459] - A zero-build Node.js studio for making HTML5
+  games and procedural voxel worlds. [MIT][403].
 * [Gmsh][138] - A 3D finite-element grid generator with a built-in CAD engine
   and post-processor. [GNU GPLv2][14] or later.
 * [libcaca][114] - An ASCII graphics rendering library for terminal-based
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/krilantis/gamecraft-studio
