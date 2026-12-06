@@ -830,6 +830,9 @@ This is a catch-all category for things that don't fit anywhere else.
   interfaces. [WTFPLv2][169].
 * [libnoise][101] - A portable coherent noise-generation library. Implemented
   in C++. [GNU LGPLv2][102] or later.
+* [OpenCode GameDev Studio][459] - One-click OpenCode setup for game
+  development: 58 AI agents and 38 skills, with MCP guides for Roblox Studio,
+  Unreal, Unity, Godot and GameMaker. [MIT][403].
 * [PhysicsFS][99] - A library to provide abstract access to various
   archives. [zlib][45].
 * [ScummVM][53] - A program which allows you to run certain classic graphical
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/M1dwix/opencode-gamedev-studio
