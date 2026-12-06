@@ -529,6 +529,9 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 ### Animation ###
 
+* [Loopixel Importers][459] - Free sprite sheet & JSON atlas importers
+  and transparent halo cleaner for Godot 4, Aseprite, Unity, and RPG Maker.
+  [Expat][11].
 * [Synfig Studio][104] - A 2D animation tool. [GNU GPLv2][14] or later.
 
 ### Bitmap Compression ###
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/zane-labs/loopixel-importers
