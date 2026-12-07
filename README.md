@@ -512,6 +512,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 * [Kenney Game Icons][411] - A font pack specifically designed for (browser) games and other gaming related websites/projects. [CC0][289].
 * [Material Design Icons][291] - An official icon set from Google following
   specific guidelines. [Apache2.0][20].
+* [RBXGFX Free Gamepass Icon Pack][459] - 10 circular-safe 512x512 PNG gamepass and HUD icons ready for game UIs. [CC0][289].
 * [Tango Icon Library][300] - An icon set project with a goal to create a
   consistent user interface. Public domain.
 
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://rbxgfx.com/tools/roblox-gamepass-icon-pack
