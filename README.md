@@ -476,6 +476,9 @@ may be removed upon clarification.
 
 This is a section for everything else that doesn't fit in some other graphics category.
 
+* [Almighty Free Rigged Game Characters][459] - Rigged and animated 3D game
+  characters (GLB and FBX) with Godot 4, Unity, Roblox, Three.js and Babylon.js
+  playback scripts. [CC0][289].
 * [Blender 3D Model Repository][296] - User-submitted 3D models made with
   Blender. Various licenses, including free ones.
 * [Blend Swap][355] - A community of Blender artists and their work. Various
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/founden-bot/free-rigged-game-characters
