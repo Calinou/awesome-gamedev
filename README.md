@@ -602,7 +602,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 * [RenderDoc][443] - Graphics debugger that allows quick and easy single-frame capture and detailed introspection of any application using Vulkan, D3D11, OpenGL & OpenGL ES or D3D12 across Windows, Linux, Android, or Nintendo Switch™. [MIT][403].
 * [NVTOP][444] - GPU & Accelerator process monitoring for AMD, Apple, Huawei, Intel, NVIDIA and Qualcomm. [GNU GPLv3][23].
 * [RadeonTop][445] - View your GPU utilization, both for the total activity percent and individual blocks. [GNU GPLv3][23].
-
+* [paprika3d][459] - Headless Chrome MCP server and CLI for coding agents to visually inspect, playtest on a deterministic clock, and profile Three.js and WebGL games. [Apache 2.0][71].
 ## Learning Resources ##
 
 These are all collections of information to help you learn about things that
@@ -1287,3 +1287,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://paprika3d.com
