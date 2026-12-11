@@ -95,6 +95,8 @@ This contains collections of miscellaneous assets of different kinds.
 * [Musagi][35] - A large and sophisticated music editor. [Expat][11].
 * [MuseScore][422] - A music notation program capable of generating engraved scores and audio and MIDI files. [GNU GPLv2][14] or later.
 * [rFXGen][391] - A tool to generate sound waves procedurally. [zlib][45].
+* [WebCodecs Audio Visualizer Starter][459] - Zero-WASM browser audio visualizer
+  toolkit using Web Audio API and WebCodecs. [MIT][403].
 
 ### General ###
 
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/soler-yang/webcodecs-audio-visualizer-starter
