@@ -99,6 +99,7 @@ This contains collections of miscellaneous assets of different kinds.
 ### General ###
 
 * [GameSounds.xyz][413] - Royalty free music and sounds. Various licenses,
+* [SCloudConverter](https://scloudconverter.com/) - Free online audio converter for converting audio files between MP3, WAV, FLAC, and OGG in the browser.
   including free ones.
 * [Musical Artifacts][345] - A collection of music-related everything. Various
   licenses, all CC.
