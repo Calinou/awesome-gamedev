@@ -612,6 +612,9 @@ We aim for *complete* and *current* resources here whenever possible.
 
 ### Game Design ###
 
+* [Awesome Game Skill][459] - Curated list and 33 MIT game-feel, combat,
+  and roguelike engineering specifications with interactive browser demos.
+  [Expat][11].
 * [School of Game Design, Wikiversity][352] - A collection of learning resources
   for would-be game designers. [CC-BY-SA-3.0][127].
 
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/gdfsdjj145/awesome-game-skill
