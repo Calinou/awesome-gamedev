@@ -122,6 +122,9 @@ This contains collections of miscellaneous assets of different kinds.
   music. Various licenses, all copyright-free (varies by piece).
 * [Open Music Archive][295] - Digitized out-of-copyright sound
   recordings. Public domain in the UK.
+* [Purple Maple Game BGM][459] - 60 seamless looping anime, JRPG, and boss
+  battle game music tracks (OGG/MP3 with LOOPSTART tags). [CC0][289] and
+  [CC-BY-4.0][136].
 * [Silverman Sound Studios' Music Tracks][368] - A bunch of musical
   tracks. [CC-BY-4.0][136].
 
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://bgm.ai-purplemaple.com/
