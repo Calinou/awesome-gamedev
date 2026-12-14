@@ -570,7 +570,11 @@ This category contains any 'grab-bags' of different kinds of art assets.
   unstructured 3D triangular meshes. [GNU GPLv2][14] or later.
 * [Dilay][364] - A 3D sculpting application that provides an intuitive workflow
   using a number of powerful modelling tools. [GNU GPLv3][23] or later.
-
+* [Mesh Editor][459] - Browser and desktop 3D modeling studio powered by
+  Babylon.js with sculpting, CSG booleans, UV unwrapping, PBR texture painting,
+  baking, rigging, Draco/WebP GLB export, and an optional BYO-AI agent.
+  [Apache2.0][20].
+  
 ### Procedural Generators ###
 
 * [SpaceshipGenerator][376] - A Blender script allowing generation of spaceships
@@ -1287,3 +1291,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/peer2p/mesheditor
