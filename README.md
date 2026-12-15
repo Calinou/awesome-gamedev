@@ -820,6 +820,9 @@ This is a catch-all category for things that don't fit anywhere else.
 * [Assimp][100] - Open Asset Import Library; a portable way to import various
   well-known 3D model formats in a uniform manner. Implemented in C++, with a
   range of bindings. [3-clause BSD][29].
+* [Balance-Anything][459] - Has bots play a game's rules thousands of times and
+  fails the build when win rates leave the bands you set. Implemented in
+  Python. [Expat][11].
 * [Easel.js][265] - Provides a range of tools to make working with the HTML5
   Canvas API easier. Implemented in ECMAScript. [Expat][11].
 * [EnginesDatabase.com][435] - A crowd-sourced database website of Game
@@ -832,6 +835,9 @@ This is a catch-all category for things that don't fit anywhere else.
   in C++. [GNU LGPLv2][102] or later.
 * [PhysicsFS][99] - A library to provide abstract access to various
   archives. [zlib][45].
+* [Puzzle-Anything][460] - Proves generated puzzle levels solvable, measures
+  their difficulty with simulated players and orders them on a curve.
+  Implemented in Python. [Expat][11].
 * [ScummVM][53] - A program which allows you to run certain classic graphical
   point-and-click adventure games, provided you already have their data
   files. [GNU GPLv2][14] or later.
@@ -1287,3 +1293,5 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/Egecan33/balance-anything
+[460]: https://github.com/Egecan33/puzzle-anything
