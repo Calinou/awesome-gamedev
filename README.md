@@ -817,6 +817,9 @@ an engine would.
 
 This is a catch-all category for things that don't fit anywhere else.
 
+* [AI Game Dev Assistant][459] - A Python command-line tool and agent skill
+  for importing assets into Godot, exporting Web builds and generating
+  sound effects. [Expat][11].
 * [Assimp][100] - Open Asset Import Library; a portable way to import various
   well-known 3D model formats in a uniform manner. Implemented in C++, with a
   range of bindings. [3-clause BSD][29].
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/DragonKingIO/ai-game-dev-assistant
