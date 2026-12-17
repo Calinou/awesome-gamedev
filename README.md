@@ -758,6 +758,9 @@ an engine would.
   targets. Implemented in Haxe. [Expat][11].
 * [HaxePunk][179] - A development framework designed to let you build games on
   any platform. [Expat][11].
+* [html5-game-fullscreen][459] - Fullscreen and landscape lock for HTML5
+  game iframes, with a rotated-viewport CSS fallback for iOS Safari.
+  Implemented in ECMAScript. [MIT][403].
 * [ImGuizmo][402] - An immediate mode 3D gizmo for scene editing and other controls based on [Dear ImGui][400]. [MIT][403].
 * [Kcp][414] - A fast and reliable ARQ protocol that helps fast-action games reduct network latency. [MIT][403].
 * [Kivy][80] - Rapid-development library for multi-touch and visual apps on many
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/ZHENGCHUANGPENG/html5-game-fullscreen
