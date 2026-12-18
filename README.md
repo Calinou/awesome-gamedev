@@ -721,6 +721,8 @@ an engine would.
 * [Allegro 5][36] - A cross-platform library for low-level tasks, like creating
   windows, accepting user input and so forth. Implemented in C and
   C++. [3-clause BSD][29].
+* [AudioPool][459] - A Godot 4 library for pooled sound playback with
+  priority-based voice stealing. Implemented in GDScript. [Expat][11].
 * [Bacon2D][72] - A framework to ease 2D game development, providing QML
   elements representing basic game entities. Implemented in C++. [Expat][11].
 * [bgfx][261] - A 'build-your-own-engine' rendering library. [FreeBSD][17].
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/Kelvarion/godot-audiopool
