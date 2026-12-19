@@ -578,6 +578,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 ### Spritesheet Tools ###
 
+* [FrameMint][459] - Browser tool that aligns sliced sprite frames to a fixed anchor (bottom, center, top or manual) to remove foot-drift and jitter; optional Python CLI included. [MIT][403]
 * [Piskel][15] - Online pixel art and animated sprite creator. [GNU AGPLv3][27]
   or later.
 
@@ -1287,3 +1288,5 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+
+[459]: https://fsy1sfas.github.io/FrameMint/
