@@ -580,6 +580,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 * [Piskel][15] - Online pixel art and animated sprite creator. [GNU AGPLv3][27]
   or later.
+* [PixelArtVFX][459] - Browser-local 2D pixel VFX, sprite sheet splitter, GIF-to-sprite, tileset maker, and normal map toolkit ([source][460]). [Expat][11].
 
 ### Texture Tools ###
 
@@ -1287,3 +1288,5 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://pixelartvfx.com/
+[460]: https://github.com/knowhyai/pixjuice
