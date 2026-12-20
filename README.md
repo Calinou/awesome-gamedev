@@ -400,6 +400,8 @@ may be removed upon clarification.
 * [2048][172] - The original, classic casual game. [Expat][11] (code and assets).
 * [A Dark Room][173] - A text adventure game. [MPLv2][166] (code), no
   significant assets.
+* [Bibo.js][459] - Zero-install 6DoF WebAR game and SDK powered by a 17 KB no_std
+  Rust/Wasm VIO engine. [Expat][11] (code).
 * [Blockrain.js][177] - A version of Tetris. [Expat][11] (code and assets).
 * [BrowserQuest][165] - An MMORPG. [MPLv2][166] (code), [CC-BY-SA-3.0][127] (assets).
 * [Clumsy Bird][149] - A version of Flappy Bird. [Expat][11] (code and assets).
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/sootboot12-hub/bibo.js
