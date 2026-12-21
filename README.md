@@ -285,6 +285,7 @@ Unless stated otherwise, these engines are implemented in ECMAScript.
 * [ODE][117] - Open Dynamics Engine; implemented in C++. Designed to simulate
   rigid body dynamics. [Original BSD][118].
 * [Oimo.js][272] - Implemented in ECMAScript. [Expat][11].
+* [OnePhysics][459] - Implemented in C#. Deterministic 2D and 3D physics for .NET: rigid bodies, joints, ropes, cloth, soft bodies, fluids, vehicles and ragdolls, bit-identical on every platform, with snapshots and per-step world hashes for rollback and lockstep. [MIT][403] or [Apache2.0][20].
 * [Physics.js][274] - Implemented in ECMAScript. [Expat][11].
 * [Rapier][438] - Fast 2D and 3D physics engine for the Rust programming language. [Apache2.0][20]
 
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://recursiveai.org/onephysics/
