@@ -94,6 +94,7 @@ This contains collections of miscellaneous assets of different kinds.
   module files. [GNU GPLv3][23] or later.
 * [Musagi][35] - A large and sophisticated music editor. [Expat][11].
 * [MuseScore][422] - A music notation program capable of generating engraved scores and audio and MIDI files. [GNU GPLv2][14] or later.
+* [Retro SFX MCP][459] - An MCP server that generates 8-bit sound effects as WAV files, offline. [MIT][403]
 * [rFXGen][391] - A tool to generate sound waves procedurally. [zlib][45].
 
 ### General ###
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/pphill00/retro-sfx-mcp
