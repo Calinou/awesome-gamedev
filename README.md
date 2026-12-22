@@ -75,6 +75,9 @@ This contains collections of miscellaneous assets of different kinds.
   licenses, all CC or free-er.
 * [Open Source Game Clones][392] - A collection of open source videogames that
   are clones of old games.
+* [Material Collection Room](https://myassetroom.com) - A searchable catalog of
+  40,000+ 3D models, rigged animations, sprites, icons, PBR materials, HDRIs,
+  and game audio with live in-browser 3D previews and 117 themed sets.
 
 ## Audio ##
 
