@@ -543,6 +543,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 ### Editors ###
 * [Blender][25] - A 3D modelling and rendering editor. [GNU GPLv2][14] or later.
 * [Canvascript][441] - A tool for creating HTML canvas graphics without writing code. [GNU GPLv3][23] or later.
+* [Ferracotta][459] - A Spore-style 3D creature creator with SDF sculpting, shell fur, IK animation, and rigged glTF export. [MIT][403] or [Apache2.0][20].
 * [GIMP][22] - The GNU Image Manipulation Program. Designed for photo
   retouching, image composition and similar tasks. [GNU GPLv3][23] or later.
 * [GrafX2][310] - A bitmap paint program specialized for 256-color
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/BobertNeek/Ferracotta
