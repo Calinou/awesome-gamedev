@@ -271,6 +271,7 @@ Unless stated otherwise, these engines are implemented in ECMAScript.
 * [PuzzleScript][362] - [Expat][11].
 * [Sprig][431] - [MIT][403].
 * [Superpowers][357] - [ISC][358].
+* [WeedJS (Web Engine for Enhanced Dynamics)][459] - Multithreaded, with Box2D 3 and LiquidFun compiled to WebAssembly. [ISC][358].
 
 ### Physics ###
 
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/brotochola/Web-Engine-for-Enhanced-Dynamics
