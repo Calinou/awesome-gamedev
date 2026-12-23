@@ -580,6 +580,9 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 * [Piskel][15] - Online pixel art and animated sprite creator. [GNU AGPLv3][27]
   or later.
+* [SpriteSheetGen Importer][459] - A Godot 4 editor plugin and GDScript utility that builds
+  SpriteFrames resources from PNG + JSON sprite sheets (TexturePacker JSON
+  Hash/Array, export.json manifests or uniform-grid PNGs) for AnimatedSprite2D. [MIT][403].
 
 ### Texture Tools ###
 
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/terror668/godot-spritesheetgen-importer
