@@ -533,6 +533,8 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 ### Bitmap Compression ###
 
+* [fast-gif89a-lut][459] - Zero-dependency TypeScript GIF89a encoder with a 5-bit
+  RGB LUT for browser Canvas frames. [MIT][403].
 * [FLIF][343] - Reference implementation of the Free Lossless Image
   Format. Comes with additional tools. [GNU GPLv3][23] only.
 * [pngquant][16] - A command-line utility for lossy compression of PNG
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/localhost-7890/fast-gif89a-lut
