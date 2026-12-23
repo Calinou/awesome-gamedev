@@ -638,6 +638,8 @@ We aim for *complete* and *current* resources here whenever possible.
 * [Computer Science section on Saylor Academy][330] - A collection of computer
   science courses. Many of these deal with useful concepts for game
   programming. [CC-BY-3.0][5].
+* [GameDev Superpowers][459] - A handbook of game development techniques, each
+  with an interactive demo and the sources behind it. [Expat][11].
 * [Introduction to Mobile Game Development][350] - Class on making simple mobile
   games with Gideros and Lua. [Expat][11].
 
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://gamedevsuperpowers.com/
