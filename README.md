@@ -835,6 +835,10 @@ This is a catch-all category for things that don't fit anywhere else.
 * [ScummVM][53] - A program which allows you to run certain classic graphical
   point-and-click adventure games, provided you already have their data
   files. [GNU GPLv2][14] or later.
+* [SwarmPatch][459] - A library that lets a desktop game update itself: players
+  download the changed parts from each other, with your own server as the
+  fallback. Implemented in Rust, with bindings for C, C#, Node.js, Python and
+  Unity. [Expat][11].
 * [Torsion][365] - A TorqueScript IDE. [Expat][11].
 * [TrenchBroom][370] - A cross-platform level editor for Quake-engine-based
   games. Currently supports Quake, Quake 2 and Hexen 2 engine-based
@@ -1287,3 +1291,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/lofnyy/swarmpatch
