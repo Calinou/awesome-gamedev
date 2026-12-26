@@ -578,6 +578,7 @@ This category contains any 'grab-bags' of different kinds of art assets.
 
 ### Spritesheet Tools ###
 
+* [celpix-engine][459] - Zero-dependency TypeScript library for uniform sprite sheet packing, BFS auto-slicing, chroma-keying, and Sparrow v2 XML parsing. [Expat][11].
 * [Piskel][15] - Online pixel art and animated sprite creator. [GNU AGPLv3][27]
   or later.
 
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/wangbohua2942/celpix-engine
