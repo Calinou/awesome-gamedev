@@ -586,6 +586,8 @@ This category contains any 'grab-bags' of different kinds of art assets.
 * [AwesomeBump][141] - A program that generates normal, height, specular or
   ambient occlusion, roughness or metallic textures. Requires a graphics card
   with support for OpenGL4 or greater. [GNU LGPLv3][38] or later.
+* [BevelSheet Lite][459] - Browser-based 2D sprite normal map generator with live
+  2D point-light preview and OpenGL (+Y) or DirectX (-Y) PNG export. [MIT][403].
 * [Material Maker][419] - Procedural texture generation tool for use with PBR engines. [Expat][11].
 * [NeoTextureEdit][37] - An easy-to-use, graph-based, procedural texture editor. No longer maintained.
   [GNU LGPLv3][38] or later.
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/buiphucminhtam/bevelsheet-lite
