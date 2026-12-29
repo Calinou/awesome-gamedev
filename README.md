@@ -265,6 +265,8 @@ Unless stated otherwise, these engines are implemented in ECMAScript.
 * [Excalibur.js][458] - [2-clause BSD][49].
 * [kiwi.js][269] - [Expat][11].
 * [melonJS][93] - [Expat][11].
+* [motor-ISO][459] - Implemented in TypeScript. Designed for isometric pixel art
+  games. [Expat][11].
 * [panda.js][273] - [Expat][11].
 * [Phaser][64] - [Expat][11].
 * [PlayCanvas][65] - [Expat][11].
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/QuirogaAcad/motor-ISO
