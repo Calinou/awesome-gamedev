@@ -570,6 +570,9 @@ This category contains any 'grab-bags' of different kinds of art assets.
   unstructured 3D triangular meshes. [GNU GPLv2][14] or later.
 * [Dilay][364] - A 3D sculpting application that provides an intuitive workflow
   using a number of powerful modelling tools. [GNU GPLv3][23] or later.
+* [Indie 3D GLB Draco Kit][459] - CLI and Blender 4.x add-on for batch GLB Draco
+  compression, WebP texture optimization, and triangle-budget checks for Godot,
+  Unity, and Three.js. [Expat][11].
 
 ### Procedural Generators ###
 
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/founden-bot/indie-3d-glb-draco-kit
