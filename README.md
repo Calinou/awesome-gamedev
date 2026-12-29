@@ -175,6 +175,9 @@ These are full-blown game engines.
 * [Cocos2d][75] - Implemented in Python. [3-clause BSD][29].
 * [Cocos2d-android][263] - Implemented in Java. [3-clause BSD][29].
 * [Cocos2d-X][306] - Implemented in C++. Has ECMAScript, Lua and C++ scripting. [Expat][11].
+* [Conqueror's Engine][459] - Implemented in C++. 2D and 3D, with an editor.
+  Has its own scripting language, and also supports C#, Python, Java, Rust and
+  Zig. [MPLv2][166].
 * [DarkPlaces][314] - Implemented in C. [GNU GPLv2][14] or later.
 * [delta3d][373] - Implemented in C++. Also useful for
   simulations. [GNU LGPLv2][102] or later.
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/conquerorsengine/conqueror
