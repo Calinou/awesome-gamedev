@@ -90,6 +90,8 @@ This contains collections of miscellaneous assets of different kinds.
 * [Hydrogen][366] - An advanced drum machine, with a free drum kit
   included. [GNU GPLv2][14] or later.
 * [LMMS][142] - A digital audio workstation. [GNU GPLv2][14] or later.
+* [Maestro][459] - Renders game music from a written score with SoundFont samples;
+  exports stems, MIDI and MusicXML. [MIT][403]
 * [MilkyTracker][34] - Multi-platform application for creating .mod and .xm
   module files. [GNU GPLv3][23] or later.
 * [Musagi][35] - A large and sophisticated music editor. [Expat][11].
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/will21133/maestro
