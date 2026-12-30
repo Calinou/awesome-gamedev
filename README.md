@@ -136,6 +136,9 @@ This contains collections of miscellaneous assets of different kinds.
 * [sfxr-sdl][321] - A tool to generate sounds. [Expat][11].
 * [SoundBible's Royalty-free section][32] - A collection of CC or
   public-domain-licensed sounds. Various licenses, all CC or public domain.
+* [WBS Game SFX Starter for Godot 4][459] - 19 sounds (17 game sound
+  effects and two 30-second music edits) packaged as a Godot 4 addon, as
+  WAV and OGG Vorbis. [CC-BY-4.0][136].
 
 ## Communities ##
 
@@ -1287,3 +1290,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/woodbetweenstudio/wbs-godot-sfx-starter
