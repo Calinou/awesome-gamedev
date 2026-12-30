@@ -233,6 +233,7 @@ These are full-blown game engines.
   language. [Expat][11].
 * [qfusion][206] - Implemented in C++. Designed for FPS games. [GNU GPLv2][14]
   or later.
+* [Reify][459] - Implemented in C++23. Deterministic headless 3D game engine with fixed-60Hz simulation, Metal and Vulkan 1.4 rendering, WebAssembly export, and CLI/MCP tooling. [Apache 2.0][20] or [Expat][11].
 * [Ren'Py][107] - Implemented in Python. Designed for visual
   novels. [Expat][11], with some parts under [GNU LGPLv3][38] only.
 * [SGE][387] - Implemented in Python. Designed for 2-D games. [GNU GPLv3][23].
@@ -1287,3 +1288,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/reify-engine/reify
