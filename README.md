@@ -832,6 +832,9 @@ This is a catch-all category for things that don't fit anywhere else.
   in C++. [GNU LGPLv2][102] or later.
 * [PhysicsFS][99] - A library to provide abstract access to various
   archives. [zlib][45].
+* [robux-tax-and-devex-math](https://www.npmjs.com/package/robux-tax-and-devex-math) - Zero-dependency
+  TypeScript/Python library and free [3-in-1 Robux Tax & DevEx Calculator](https://bloxpayout.com/tools/robux-calculator)
+  using exact integer math. MIT.
 * [ScummVM][53] - A program which allows you to run certain classic graphical
   point-and-click adventure games, provided you already have their data
   files. [GNU GPLv2][14] or later.
