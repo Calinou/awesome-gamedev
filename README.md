@@ -242,6 +242,8 @@ These are full-blown game engines.
   programming. [GNU GPLv3][23] or later.
 * [Solarus][375] - Implemented in C++. Has a Lua API and game editor. Designed
 for Action-RPGs. [GNU GPLv3][23] or later.
+* [Space3d][459] - Implemented in Rust. Includes a 3D scene editor and headless
+  gameplay tests. [Apache2.0][20].
 * [Spearmint][203] - Implemented in C. Designed for FPS games. [GNU GPLv3][23]
   or later.
 * [Spring][121] - Implemented in C++. Designed for RTS games. [GNU GPLv2][14] or
@@ -1287,3 +1289,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+[459]: https://github.com/SpaceCorps/Space3d
